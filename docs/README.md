@@ -44,7 +44,7 @@ or dependency injection container.
 ## Installation
 
 Follow the [installation guide](../README.md#installation) for the
-tagged alpha and the Composer setup for Packagist or private GitHub access.
+tagged alpha and the Composer setup for Packagist or direct installation from GitHub.
 
 ## Quick Start
 

@@ -72,11 +72,11 @@ from your application directory.
 composer require "lakamark/image-dock-core:1.0.0-alpha.1"
 ```
 
-For early access through the private GitHub repository, use the
-same version after the tag is available. GitHub access is required.
+To install directly from GitHub after the alpha tag is available,
+register the official repository as a Composer VCS source.
 
 ```sh
-composer config repositories.image-dock-core vcs https://github.com/Lakamark/image-dock-core.git
+composer config repositories.image-dock-core vcs https://github.com/Lakamark/imagedock-core.git
 composer require "lakamark/image-dock-core:1.0.0-alpha.1"
 ```
 

@@ -10,13 +10,13 @@
         "gd",
         "psr-14"
     ],
-    "homepage": "https://github.com/Lakamark/image-dock-core",
+    "homepage": "https://github.com/Lakamark/imagedock-core",
     "type": "library",
     "license": "MIT",
     "support": {
-        "issues": "https://github.com/Lakamark/image-dock-core/issues",
-        "source": "https://github.com/Lakamark/image-dock-core",
-        "docs": "https://github.com/Lakamark/image-dock-core/blob/main/docs/README.md"
+        "issues": "https://github.com/Lakamark/imagedock-core/issues",
+        "source": "https://github.com/Lakamark/imagedock-core",
+        "docs": "https://github.com/Lakamark/imagedock-core/blob/main/docs/README.md"
     },
     "suggest": {
         "ext-gd": "Required when using the GDEngine image processor."
