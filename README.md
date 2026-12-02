@@ -157,6 +157,12 @@ usage, configuration, and extension guides.
 - [Core architecture](docs/architecture/core.md)
 - [Architecture validation](docs/architecture/validation.md)
 
+## How to participate
+
+You can help by testing the alpha, reporting an issue, improving the
+documentation, or proposing a code change. See the
+[contributing guide](CONTRIBUTING.md) to get started.
+
 ## Development
 
 ```sh
