@@ -1,0 +1,15 @@
+<?php
+
+namespace Example\Consumer;
+
+use Example\PublicService;
+use Example\ExtensionInterface;
+
+final class PublicConsumer
+{
+    public function execute(
+        PublicService $service,
+        ExtensionInterface $extension,
+    ): void {
+    }
+}

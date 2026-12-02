@@ -1,0 +1,21 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Example;
+
+use ImageDock\Core\Attributes\Internal;
+use ImageDock\Core\Attributes\PublicApi;
+
+final class ExampleService
+{
+    #[Internal]
+    private string $name;
+
+    #[PublicApi]
+    public function execute(): void
+    {
+        $service = new #[Internal] class {
+        };
+    }
+}

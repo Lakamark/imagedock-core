@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+# Scripts Windows
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Images et archives
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.avif binary
+*.bmp  binary
+*.ico  binary
+*.tif  binary
+*.tiff binary
+*.zip  binary

@@ -1,0 +1,21 @@
+<?php
+
+declare(strict_types=1);
+
+namespace ImageDock\Tests\Fixtures\Architecture\DependencyScanner;
+
+use DateTimeImmutable as FirstDate;
+use datetimeimmutable as SecondDate;
+
+final class CaseInsensitiveImports
+{
+    public function createFirst(): object
+    {
+        return new FirstDate();
+    }
+
+    public function createSecond(): object
+    {
+        return new SecondDate();
+    }
+}

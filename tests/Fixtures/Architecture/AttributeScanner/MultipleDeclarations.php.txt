@@ -1,0 +1,38 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Example\First {
+    use ImageDock\Core\Attributes\Internal as Hidden;
+    use ImageDock\Core\Attributes\PublicApi;
+    use ImageDock\Core\Attributes\ExtensionPoint;
+
+    #[Hidden]
+    final class InternalService
+    {
+    }
+
+    #[PublicApi, ExtensionPoint]
+    interface EngineInterface
+    {
+    }
+
+    #[\ImageDock\Core\Attributes\Internal]
+    trait InternalBehavior
+    {
+    }
+}
+
+namespace Example\Second {
+    use ImageDock\Core\Attributes\PublicApi;
+
+    #[PublicApi]
+    enum Status
+    {
+        case Ready;
+    }
+
+    final class UntaggedService
+    {
+    }
+}

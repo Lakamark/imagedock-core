@@ -1,0 +1,4 @@
+<?php
+
+use ImageDock\Core\Application\ImageDockApplication;
+use ImageDock\Core\Application\ApplicationConfig;

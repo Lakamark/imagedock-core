@@ -1,0 +1,4 @@
+#!/usr/bin/env php
+<?php
+
+use ImageDock\Core\ImageDockCore;

@@ -1,0 +1,65 @@
+{
+    "name": "lakamark/image-dock-core",
+    "description": "Framework-independent PHP library for storing original images, generating variants, and publishing image lifecycle events.",
+    "keywords": [
+        "image-processing",
+        "image-storage",
+        "image-resize",
+        "thumbnails",
+        "webp",
+        "gd",
+        "psr-14"
+    ],
+    "homepage": "https://github.com/Lakamark/image-dock-core",
+    "type": "library",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/Lakamark/image-dock-core/issues",
+        "source": "https://github.com/Lakamark/image-dock-core",
+        "docs": "https://github.com/Lakamark/image-dock-core/blob/main/docs/README.md"
+    },
+    "suggest": {
+        "ext-gd": "Required when using the GDEngine image processor."
+    },
+    "require": {
+        "php": "^8.5",
+        "symfony/filesystem": "^8.2",
+        "psr/event-dispatcher": "^1.0",
+        "symfony/mime": "^8.2",
+        "symfony/lock": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.0",
+        "phpstan/phpstan": "^2.3",
+        "squizlabs/php_codesniffer": "^4.0",
+        "symfony/var-dumper": "^8.1",
+        "ext-gd": "*",
+        "symfony/finder": "^8.2",
+        "nikic/php-parser": "^5.10",
+        "symfony/process": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "ImageDock\\Core\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ImageDock\\Tests\\": "tests/",
+            "ImageDock\\Tools\\": "tools/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "analyse": "phpstan analyse --no-progress",
+        "architecture": "@php tools/validate-architecture.php",
+        "check": [
+            "@test",
+            "@lint",
+            "@analyse",
+            "@architecture"
+        ]
+    }
+}

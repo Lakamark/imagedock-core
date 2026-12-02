@@ -1,0 +1,29 @@
+<?php
+
+declare(strict_types=1);
+
+namespace ImageDock\Tests\Fixtures\Architecture\DependencyScanner\First {
+
+    use DateTimeImmutable as Date;
+
+    final class FirstExample
+    {
+        public function createDate(): Date
+        {
+            return new Date();
+        }
+    }
+}
+
+namespace ImageDock\Tests\Fixtures\Architecture\DependencyScanner\Second {
+
+    use DateTime as Date;
+
+    final class SecondExample
+    {
+        public function createDate(): Date
+        {
+            return new Date();
+        }
+    }
+}

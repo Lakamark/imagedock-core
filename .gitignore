@@ -1,0 +1,22 @@
+# Composer
+/vendor/
+
+# Configurations locales
+/phpunit.xml
+/phpstan.neon
+/phpcs.xml
+/.phpcs.xml
+
+# Caches and rapports
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpstan-cache/
+/.phpcs-cache
+/coverage/
+
+# IDE and system
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Fixtures\Architecture\DependencyScanner;
+
+use ImageDock\Core\ImageDockCore;
+
+final class UnusedImport
+{
+
+}

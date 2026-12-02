@@ -1,0 +1,8 @@
+#!/usr/bin/env php
+<?php
+
+use Example\InternalService;
+use Example\InternalStorage;
+
+$service = new InternalService();
+$storage = new InternalStorage();

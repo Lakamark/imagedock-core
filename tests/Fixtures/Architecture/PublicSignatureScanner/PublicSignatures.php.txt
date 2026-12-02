@@ -1,0 +1,53 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Example;
+
+use Vendor\ExternalService;
+
+class PublicService extends BaseService implements ServiceInterface
+{
+    public PublicPropertyType $publicProperty;
+
+    protected ProtectedPropertyType $protectedProperty;
+
+    private PrivatePropertyType $privateProperty;
+
+    public const ConstantType VALUE = null;
+
+    public function __construct(
+        private ConstructorType $dependency,
+    ) {
+    }
+
+    public function execute(
+        ParameterType $parameter,
+        ?NullableType $nullable,
+        UnionFirst|UnionSecond $union,
+        IntersectionFirst&IntersectionSecond $intersection,
+        ExternalService $external,
+        string $name,
+    ): ReturnType {
+        return new ImplementationType();
+    }
+
+    protected function extend(
+        ProtectedParameterType $parameter,
+    ): ProtectedReturnType {
+    }
+
+    private function process(
+        PrivateParameterType $parameter,
+    ): PrivateReturnType {
+    }
+}
+
+interface ServiceInterface extends ParentInterface
+{
+    public function handle(InterfaceParameterType $parameter): InterfaceReturnType;
+}
+
+class EmptyService
+{
+}
