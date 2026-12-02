@@ -65,11 +65,10 @@ or dependency injection container.
 
 ## Installation
 
-Once `v1.0.0-alpha.1` is available on Packagist, run this command
-from your application directory.
+To install ImageDock Core from Packagist, run this command from your application directory.
 
 ```sh
-composer require "lakamark/image-dock-core:1.0.0-alpha.1"
+composer require "lakamark/image-dock-core:1.0.0-alpha.2"
 ```
 
 To install directly from GitHub after the alpha tag is available,
@@ -77,7 +76,7 @@ register the official repository as a Composer VCS source.
 
 ```sh
 composer config repositories.image-dock-core vcs https://github.com/Lakamark/imagedock-core.git
-composer require "lakamark/image-dock-core:1.0.0-alpha.1"
+composer require "lakamark/image-dock-core:1.0.0-alpha.2"
 ```
 
 ## Quick Start
